@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/minddrop-banner.svg" alt="MindDrop" width="100%" />
+  <img src="assets/project-house-research-hero.webp" alt="MindDrop" width="100%" />
 </p>
 
 # MindDrop
